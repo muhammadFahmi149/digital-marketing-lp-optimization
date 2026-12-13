@@ -1,0 +1,15 @@
+Var_Dual,Kendala,Nilai_Dual (y_j >= 0),Shadow_Price (dZ/dRHS),Dampak_per_1000_USD,Status,Interpretasi_Manajerial
+y_B,Total Anggaran (B_total),0.004064137269524902,0.004064137269524902,4.0641372695249025,Binding (Aktif),"+1 USD menaikkan Z* sebesar +0.004064 konversi (+4.064 per +$1,000)"
+y_U1,Batas Atas Website (U_1),4.1135131983245796e-05,4.1135131983245796e-05,0.041135131983245796,Binding (Aktif),"+1 USD menaikkan Z* sebesar +0.000041 konversi (+0.041 per +$1,000)"
+y_U2,Batas Atas Email (U_2),1.4050318404575197e-05,1.4050318404575197e-05,0.014050318404575197,Binding (Aktif),"+1 USD menaikkan Z* sebesar +0.000014 konversi (+0.014 per +$1,000)"
+y_U3,Batas Atas Facebook (U_3),0.0,0.0,0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_U4,Batas Atas Instagram (U_4),0.0,0.0,0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_U5,Batas Atas YouTube (U_5),0.0,0.0,0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_U6,Batas Atas Google Ads (U_6),0.0,0.0,0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_L1,Batas Bawah Website (L_1),0.0,-0.0,-0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_L2,Batas Bawah Email (L_2),0.0,-0.0,-0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_L3,Batas Bawah Facebook (L_3),0.0,-0.0,-0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)
+y_L4,Batas Bawah Instagram (L_4),2.762130271651029e-06,-2.762130271651029e-06,-0.002762130271651029,Binding (Aktif),"+1 USD batas minimal menurunkan Z* sebesar -0.000003 konversi (-0.003 per +$1,000)"
+y_L5,Batas Bawah YouTube (L_5),9.811251452744267e-06,-9.811251452744267e-06,-0.009811251452744267,Binding (Aktif),"+1 USD batas minimal menurunkan Z* sebesar -0.000010 konversi (-0.010 per +$1,000)"
+y_L6,Batas Bawah Google Ads (L_6),1.8941311078161264e-05,-1.8941311078161264e-05,-0.018941311078161265,Binding (Aktif),"+1 USD batas minimal menurunkan Z* sebesar -0.000019 konversi (-0.019 per +$1,000)"
+y_V,Target Impresi Minimal (V_min),0.0,-0.0,-0.0,Non-Binding (Longgar),Non-binding (perubahan kecil batas tidak mengubah Z*)

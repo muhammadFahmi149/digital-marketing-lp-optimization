@@ -1,0 +1,15 @@
+Kendala,RHS_Saat_Ini,Shadow_Price,Allowable_Decrease,Allowable_Increase,Batas_Bawah_Valid,Batas_Atas_Valid
+Total Anggaran (B_total),100000.0,0.004064137269524902,4946.858375121166,20000.0,95053.14162487883,120000.0
+Batas Atas Website (U_1),35000.0,4.1135131983245796e-05,20000.0,10000.0,15000.0,45000.0
+Batas Atas Email (U_2),35000.0,1.4050318404575197e-05,20000.0,10000.0,15000.0,45000.0
+Batas Atas Facebook (U_3),35000.0,0.0,20000.0,inf,15000.0,inf
+Batas Atas Instagram (U_4),35000.0,0.0,30000.0,inf,5000.0,inf
+Batas Atas YouTube (U_5),35000.0,0.0,30000.0,inf,5000.0,inf
+Batas Atas Google Ads (U_6),35000.0,0.0,30000.0,inf,5000.0,inf
+Batas Bawah Website (L_1),5000.0,-0.0,inf,30000.0,-inf,35000.0
+Batas Bawah Email (L_2),5000.0,-0.0,inf,30000.0,-inf,35000.0
+Batas Bawah Facebook (L_3),5000.0,-0.0,inf,10000.0,-inf,15000.0
+Batas Bawah Instagram (L_4),5000.0,-2.762130271651029e-06,5000.0,10000.0,0.0,15000.0
+Batas Bawah YouTube (L_5),5000.0,-9.811251452744267e-06,5000.0,10000.0,0.0,15000.0
+Batas Bawah Google Ads (L_6),5000.0,-1.8941311078161264e-05,5000.0,10000.0,0.0,15000.0
+Target Impresi Minimal (V_min),48340.13608310406,-0.0,inf,2515.483217757926,-inf,50855.61930086198

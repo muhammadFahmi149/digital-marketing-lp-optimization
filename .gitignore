@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Gradio local cache
+.gradio/
+flagged/
+
+# Credentials & secrets
+.env
+.env.*
+kaggle.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Colab runtime folders
+.config/
+sample_data/
